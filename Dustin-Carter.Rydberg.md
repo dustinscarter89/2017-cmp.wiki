@@ -1,5 +1,5 @@
 """
-Created on Sun Sep 10 15:45:45 2017
+Created on Sun Sep 24 15:45:45 2017
 
 @author: dustinscarter
 """
@@ -43,3 +43,4 @@ while good_n is False:
         good_n = True
         invlambda = R*(1.0/m**2 - 1/n**2)
         print("m=",m, ", n=",n, ', wavelength is', 1/invlambda, "nm")
+
